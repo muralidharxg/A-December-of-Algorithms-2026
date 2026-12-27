@@ -84,4 +84,5 @@ int main()
 		temp=temp/10;
 	}
 	printf("%d %d",res,sum);
+	return 0;
 }
